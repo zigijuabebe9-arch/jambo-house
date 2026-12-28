@@ -2,20 +2,126 @@
 <!DOCTYPE html>
 <html lang="am">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>የእኔ ንግድ</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ቤተሰብ ጃምቦ ሀውስ</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8f1;
+  color: #183b25;
+  text-align: center;
+}
+header {
+  background: #075b32;
+  color: white;
+  padding: 35px 15px;
+}
+header h1 { font-size: 30px; }
+nav {
+  background: #0b4328;
+  padding: 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+.hero {
+  padding: 55px 15px;
+  background: #dcefdc;
+}
+.hero h2 { font-size: 27px; }
+section { padding: 30px 15px; }
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 15px;
+  max-width: 700px;
+  margin: auto;
+}
+.item {
+  background: white;
+  padding: 22px 10px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+}
+.item h3 { color: #08713b; }
+.contact {
+  background: #075b32;
+  color: white;
+  padding: 35px 15px;
+}
+.contact a {
+  color: #fff;
+  font-size: 22px;
+}
+footer {
+  background: #063c23;
+  color: white;
+  padding: 15px;
+}
+</style>
 </head>
 <body>
-    <h1>እንኳን ወደ ንግዳችን በደህና መጡ!</h1>
 
-    <h2>ስለ እኛ</h2>
-    <p>ጥራት ያላቸውን ምርቶች እናቀርባለን።</p>
+<header>
+<h1>ቤተሰብ ጃምቦ ሀውስ</h1>
+<p>እንኳን ወደ ቤተሰባችን በደህና መጡ!</p>
+</header>
 
-    <h2>አገልግሎቶቻችን</h2>
-    <p>ለደንበኞቻችን ምርጥ አገልግሎት እንሰጣለን።</p>
+<nav>
+<a href="#home">መነሻ</a>
+<a href="#menu">አገልግሎቶች</a>
+<a href="#contact">አድራሻ</a>
+</nav>
 
-    <h2>አግኙን</h2>
-    <p>ስልክ: 09XXXXXXXX</p>
+<div class="hero" id="home">
+<h2>ቤተሰብ ጃምቦ ሀውስ</h2>
+<p>ጥራት • ጣዕም • አገልግሎት</p>
+<p>በደብረ ማርቆስ የሚገኝ የቤተሰብ መዝናኛ ቦታ።</p>
+</div>
+
+<section id="menu">
+<h2>አገልግሎቶቻችን</h2>
+<div class="menu">
+<div class="item">
+<h3>☕ ቡናና ሻይ</h3>
+<p>ቡናና ሻይ</p>
+</div>
+<div class="item">
+<h3>🥛 ወተት</h3>
+<p>ትኩስ ወተት</p>
+</div>
+<div class="item">
+<h3>🥤 መጠጦች</h3>
+<p>አልኮልና ለስላሳ መጠጦች</p>
+</div>
+<div class="item">
+<h3>🍖 ጥብስ</h3>
+<p>Collection ጥብስ</p>
+</div>
+<div class="item">
+<h3>🍲 የጾም ምግቦች</h3>
+<p>በትዕዛዝ የሚዘጋጁ</p>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>ያግኙን</h2>
+<p>አድራሻ፦ ደብረ ማርቆስ</p>
+<p>ስልክ፦</p>
+<a href="tel:0920331809">0920331809</a>
+</section>
+
+<footer>
+<p>© 2026 ቤተሰብ ጃምቦ ሀውስ</p>
+<p>መብቱ የተጠበቀ ነው።</p>
+</footer>
+
 </body>
 </html>
+
