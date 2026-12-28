@@ -6,62 +6,84 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ቤተሰብ ጃምቦ ሀውስ</title>
 <style>
-* { box-sizing: border-box; }
+* {box-sizing:border-box}
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f8f1;
-  color: #183b25;
-  text-align: center;
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4f8f1;
+ color:#243b2b;
 }
 header {
-  background: #075b32;
-  color: white;
-  padding: 35px 15px;
+ background:#14532d;
+ color:white;
+ text-align:center;
+ padding:35px 15px;
 }
-header h1 { font-size: 30px; }
+header h1 {font-size:30px;margin:0 0 10px}
+header p {margin:0}
 nav {
-  background: #0b4328;
-  padding: 15px;
+ background:#0b3d23;
+ padding:14px;
+ text-align:center;
 }
 nav a {
-  color: white;
-  text-decoration: none;
-  margin: 10px;
+ color:white;
+ text-decoration:none;
+ margin:0 10px;
+ font-weight:bold;
 }
 .hero {
-  padding: 55px 15px;
-  background: #dcefdc;
+ text-align:center;
+ padding:55px 20px;
+ background:linear-gradient(#14532dcc,#14532dcc),
+ url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1200');
+ background-size:cover;
+ background-position:center;
+ color:white;
 }
-.hero h2 { font-size: 27px; }
-section { padding: 30px 15px; }
+.hero h2 {font-size:30px}
+.hero p {font-size:18px}
+section {padding:30px 15px;text-align:center}
+h2 {color:#14532d}
 .menu {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
-  gap: 15px;
-  max-width: 700px;
-  margin: auto;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+ max-width:1000px;
+ margin:auto;
 }
 .item {
-  background: white;
-  padding: 22px 10px;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px #0001;
+ background:white;
+ border-radius:15px;
+ overflow:hidden;
+ box-shadow:0 3px 12px #0002;
+ padding-bottom:15px;
 }
-.item h3 { color: #08713b; }
+.item img {
+ width:100%;
+ height:170px;
+ object-fit:cover;
+}
+.item h3 {color:#14532d}
 .contact {
-  background: #075b32;
-  color: white;
-  padding: 35px 15px;
+ background:#e1efdf;
+ padding:30px 15px;
 }
-.contact a {
-  color: #fff;
-  font-size: 22px;
+.whatsapp {
+ display:inline-block;
+ background:#25D366;
+ color:white;
+ padding:15px 25px;
+ border-radius:30px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:15px;
 }
 footer {
-  background: #063c23;
-  color: white;
-  padding: 15px;
+ background:#0b3d23;
+ color:white;
+ text-align:center;
+ padding:20px;
 }
 </style>
 </head>
@@ -69,72 +91,70 @@ footer {
 
 <header>
 <h1>ቤተሰብ ጃምቦ ሀውስ</h1>
-<p>እንኳን ወደ ቤተሰባችን በደህና መጡ!</p>
+<p>ጥራት • ጣዕም • እንግዳ ተቀባይነት</p>
 </header>
 
 <nav>
 <a href="#home">መነሻ</a>
 <a href="#menu">አገልግሎቶች</a>
-<a href="#contact">አድራሻ</a>
+<a href="#contact">አግኙን</a>
 </nav>
 
 <div class="hero" id="home">
-<h2>ቤተሰብ ጃምቦ ሀውስ</h2>
-<p>ጥራት • ጣዕም • አገልግሎት</p>
-<p>በደብረ ማርቆስ የሚገኝ የቤተሰብ መዝናኛ ቦታ።</p>
+<h2>እንኳን ወደ ቤተሰብ ጃምቦ ሀውስ በደህና መጡ!</h2>
+<p>ጥሩ ጣዕምና ምቹ አገልግሎት በአንድ ቦታ።</p>
 </div>
 
 <section id="menu">
-<h2>አገልግሎቶቻችን</h2>
+<h2>የእኛ አገልግሎቶች</h2>
 <div class="menu">
+
 <div class="item">
-<h3>☕ ቡናና ሻይ</h3>
-<p>ቡናና ሻይ</p>
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="ቡና">
+<h3>ቡናና ሻይ</h3>
+<p>ጣፋጭ ቡናና ሻይ</p>
 </div>
+
 <div class="item">
-<h3>🥛 ወተት</h3>
+<img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600" alt="ወተት">
+<h3>ወተት</h3>
 <p>ትኩስ ወተት</p>
 </div>
+
 <div class="item">
-<h3>🥤 መጠጦች</h3>
+<img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=600" alt="መጠጦች">
+<h3>መጠጦች</h3>
 <p>አልኮልና ለስላሳ መጠጦች</p>
 </div>
+
 <div class="item">
-<h3>🍖 ጥብስ</h3>
-<p>Collection ጥብስ</p>
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600" alt="ጥብስ">
+<h3>Collection ጥብስ</h3>
+<p>ጣፋጭና ልዩ ጥብስ</p>
 </div>
+
 <div class="item">
-<h3>🍲 የጾም ምግቦች</h3>
-<p>በትዕዛዝ የሚዘጋጁ</p>
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600" alt="የጾም ምግብ">
+<h3>የጾም ምግቦች</h3>
+<p>በትዕዛዝ የሚዘጋጁ የጾም ምግቦች</p>
 </div>
+
 </div>
 </section>
 
 <section class="contact" id="contact">
-<h2>ያግኙን</h2>
-<p>አድራሻ፦ ደብረ ማርቆስ</p>
-<p>ስልክ፦</p>
-<a href="tel:0920331809">0920331809</a>
+<h2>እኛን ያግኙ</h2>
+<p>📍 ደብረማርቆስ</p>
+<p>📞 0920331809</p>
+<a class="whatsapp" href="https://wa.me/251920331809?text=Hello%20Jambo%20House">
+📱 በWhatsApp ይዘዙን
+</a>
 </section>
 
 <footer>
 <p>© 2026 ቤተሰብ ጃምቦ ሀውስ</p>
-<p>መብቱ የተጠበቀ ነው።</p>
+<p>እናመሰግናለን!</p>
 </footer>
-<a href="https://wa.me/251920331809?text=Hello%20Jambo%20House"
-style="
-display:block;
-background:#25D366;
-color:white;
-padding:16px;
-margin:20px;
-border-radius:12px;
-text-decoration:none;
-font-size:20px;
-text-align:center;
-font-weight:bold;">
-📱 በWhatsApp ይዘዙን
-</a>
+
 </body>
 </html>
-
